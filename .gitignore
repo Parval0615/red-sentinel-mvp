@@ -21,6 +21,8 @@ yarn.lock
 *.ckpt
 *.safetensors
 data/
+!frontend/data/
+!frontend/data/mock_events.json
 datasets/raw/
 checkpoints/
 wandb/

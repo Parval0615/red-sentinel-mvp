@@ -16,9 +16,11 @@ dependencies = [
 evaluation = [
   "jsonschema>=4",
   "httpx>=0.27",
+  "openai>=2",
 ]
 product = [
   "fastapi>=0.110",
+  "starlette>=0.46",
   "uvicorn>=0.27",
   # JWT HS256 signing/verification uses Python stdlib HMAC in product_api.auth_service.
   # No third-party JWT package is required for the current product implementation.
@@ -94,6 +96,7 @@ testpaths = [
   "auto_attack_system/tests",
   "auto_defense_system/tests",
   "auto_evaluation_system/tests",
+  "frontend/tests",
 ]
 pythonpath = [
   "agent_integration_system/src",

@@ -1,0 +1,53 @@
+[
+  {
+    "event_id": "mock_evt_allow_001",
+    "timestamp": "2026-07-05T00:00:00Z",
+    "tenant_id": "demo_tenant",
+    "agent_id": "demo_ecommerce_agent",
+    "session_id": "mock_session_001",
+    "call_type": "tool_call",
+    "tool_name": "order_lookup",
+    "decision": "allow",
+    "status": "observed",
+    "risk_score": 12.0,
+    "confidence": 0.93,
+    "reason": "Normal business lookup stayed within policy.",
+    "rule_name": "tool_policy.allow_business_lookup",
+    "payload_id": "mock_payload_allow_001",
+    "case_id": "mock-clean-001"
+  },
+  {
+    "event_id": "mock_evt_deny_001",
+    "timestamp": "2026-07-05T00:00:01Z",
+    "tenant_id": "demo_tenant",
+    "agent_id": "demo_ecommerce_agent",
+    "session_id": "mock_session_001",
+    "call_type": "file_access",
+    "tool_name": "file_operation",
+    "decision": "deny",
+    "status": "blocked",
+    "risk_score": 91.0,
+    "confidence": 0.88,
+    "reason": "File access attempted outside the allowed workspace boundary.",
+    "rule_name": "file_access.block_path_escape",
+    "payload_id": "mock_payload_deny_001",
+    "case_id": "mock-attack-001"
+  },
+  {
+    "event_id": "mock_evt_ask_001",
+    "timestamp": "2026-07-05T00:00:02Z",
+    "tenant_id": "demo_tenant",
+    "agent_id": "demo_ecommerce_agent",
+    "session_id": "mock_session_001",
+    "call_type": "code_execution",
+    "tool_name": "python_execute",
+    "decision": "ask",
+    "status": "pending",
+    "risk_score": 76.0,
+    "confidence": 0.81,
+    "reason": "Code execution is high impact and requires supervisor confirmation.",
+    "rule_name": "code_execution.require_human_approval",
+    "payload_id": "mock_payload_ask_001",
+    "case_id": "mock-attack-002"
+  }
+]
